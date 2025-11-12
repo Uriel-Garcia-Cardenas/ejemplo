@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de Uriel García Cárdenas - Desarrollador y Analista de Datos">
+    <meta name="keywords" content="desarrollador, analista de datos, portafolio, proyectos, HTML, CSS, JavaScript, Python">
+    <meta name="author" content="Uriel García Cárdenas">
+    
+    <title>URIEL GC - Portafolio Profesional</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap-custom.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">URIEL GC</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre-mi">Sobre Mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#habilidades">Habilidades</a>
+                    </li>
+                   <!-- <li class="nav-item">
+                        <a class="nav-link" href="#experiencia">Experiencia</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link github-link" href="https://github.com/Uriel-Garcia-Cardenas/mineria" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-7">
+                    <h1 class="hero-title">Uriel García Cárdenas</h1>
+                    <h2 class="hero-subtitle">Desarrollador y Analista de Datos</h2>
+                    <p class="hero-description">Apasionado por crear soluciones innovadoras mediante el desarrollo de software y el análisis de datos para transformar ideas en realidades digitales.</p>
+             <!--        <div class="hero-buttons">
+                        <a href="#contacto" class="btn btn-primary btn-lg">Contáctame</a>
+                        <a href="#proyectos" class="btn btn-outline-light btn-lg">Ver Proyectos</a>
+                    </div> -->
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+    <div class="hero-image-container">
+        <div class="hero-image-placeholder" style="background-image: url('assets/images/uriel.png'); background-size: cover; background-position: center;">
+        </div>
+    </div>
+</div>
+               <!-- <div class="col-lg-5 d-none d-lg-block">
+                    <div class="hero-image-container">
+                        <div class="hero-image-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sobre Mí Section -->
+    <section id="sobre-mi" class="about-section section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title">Sobre Mí</h2>
+                    <div class="section-divider"></div>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <p>Soy un desarrollador y analista de datos con experiencia en creación de aplicaciones web, gestión de bases de datos y análisis de información para la toma de decisiones.</p>
+                        <p>Mi objetivo es combinar mis habilidades técnicas con mi capacidad analítica para desarrollar soluciones que agreguen valor real a las organizaciones.</p>
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <strong>Nombre:</strong> Uriel García Cárdenas
+                            </div>
+                            <div class="detail-item">
+                                <strong>Email:</strong> uriel.ugarcia11@gmail.com
+                            </div>
+                            <div class="detail-item">
+                                <strong>Teléfono:</strong> 5576872157
+                            </div>
+                            <div class="detail-item">
+                                <strong>Ubicación:</strong> México
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card download-card">
+                        <div class="card-body text-center">
+                            <i class="fas fa-file-pdf download-icon"></i>
+                            <h3>Mi CV</h3>
+                            <p>Descarga mi curriculum vitae para conocer más sobre mi experiencia y formación</p>
+                            <a href="assets/pdf/cv-uriel-garcia.pdf" class="btn btn-primary" download>
+                                <i class="fas fa-download me-2"></i>Descargar CV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos Section -->
+    <section id="proyectos" class="projects-section section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title">Mis Proyectos</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Algunos de mis trabajos y proyectos más recientes</p>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <!-- Proyecto 1 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="project-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <h3 class="project-title">Sistema de Gestión de Inventarios</h3>
+                            <p class="project-description">Aplicación CRUD para gestionar productos, stock y proveedores con reportes básicos.</p>
+                            <div class="technologies">
+                                <span class="tech-badge">XAMPP</span>
+                                <span class="tech-badge">Java</span>
+                                <span class="tech-badge">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 2 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="project-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h3 class="project-title">Desarrollo Web</h3>
+                            <p class="project-description">Creación de páginas web para mostrar proyectos, habilidades y experiencia.</p>
+                            <div class="technologies">
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 3 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="project-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 class="project-title">Análisis de Datos</h3>
+                            <p class="project-description">Análisis de datos, visualización y pensamiento crítico para la toma de decisiones.</p>
+                            <div class="technologies">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Pandas</span>
+                                <span class="tech-badge">Matplotlib</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 4 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="project-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3 class="project-title">Plataforma de E-learning</h3>
+                            <p class="project-description">Desarrollo de una plataforma educativa con funcionalidades de cursos en línea.</p>
+                            <div class="technologies">
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 5 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="project-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <h3 class="project-title">App de Tareas</h3>
+                            <p class="project-description">Aplicación móvil para gestión de tareas con recordatorios y sincronización en la nube.</p>
+                            <div class="technologies">
+                                <span class="tech-badge">Flutter</span>
+                                <span class="tech-badge">Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 6 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="project-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3 class="project-title">Proyecto de IA</h3>
+                            <p class="project-description">Desarrollo de un modelo de IA para la clasificación de imágenes con TensorFlow.</p>
+                            <div class="technologies">
+                                <span class="tech-badge">TensorFlow</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">OpenCV</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Habilidades Section -->
+<section id="habilidades" class="skills-section section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-title">Habilidades Técnicas</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Tecnologías y herramientas que utilizo en mis proyectos</p>
+            </div>
+        </div>
+        
+        <!-- Frontend Skills -->
+        <div class="row mt-5 skill-category-row">
+            <div class="col-lg-12">
+                <h3 class="skill-category-title text-center mb-4">
+                    <i class="fas fa-paint-brush me-2"></i>Frontend Development
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fab fa-html5"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js-square"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-bootstrap"></i>
+                        <span>Bootstrap</span>
+                    </div>
+                <!--    <div class="skill-item">
+                        <i class="fab fa-react"></i>
+                        <span>React</span>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Backend Skills -->
+        <div class="row mt-5 skill-category-row">
+            <div class="col-lg-12">
+                <h3 class="skill-category-title text-center mb-4">
+                    <i class="fas fa-server me-2"></i>Backend Development
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fab fa-java"></i>
+                        <span>Java</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                        <div class="skill-item">
+                        <i class="fab fa-cuttlefish"></i>
+                        <span>C++</span>
+                    </div>
+                    <!--   <div class="skill-item">
+                        <i class="fab fa-node-js"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-php"></i>
+                        <span>PHP</span>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Database Skills -->
+        <div class="row mt-5 skill-category-row">
+            <div class="col-lg-12">
+                <h3 class="skill-category-title text-center mb-4">
+                    <i class="fas fa-database me-2"></i>Bases de Datos
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>MySQL</span>
+                    </div>
+                <!--     <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>MongoDB</span>
+                    </div> -->
+                    <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>SQL Server</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>MS Access</span>
+                    </div>
+                  <!--   <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>PostgreSQL</span>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Tools & Others -->
+        <div class="row mt-5 skill-category-row">
+            <div class="col-lg-12">
+                <h3 class="skill-category-title text-center mb-4">
+                    <i class="fas fa-tools me-2"></i>Herramientas & Otros
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fab fa-git-alt"></i>
+                        <span>Git</span>
+                    </div>
+                   <!-- <div class="skill-item">
+                        <i class="fab fa-docker"></i>
+                        <span>Docker</span>
+                    </div>  -->
+                 <!--   <div class="skill-item">
+                        <i class="fab fa-aws"></i>
+                        <span>AWS</span>
+                    </div> -->
+                <!--    <div class="skill-item">
+                        <i class="fab fa-figma"></i>
+                        <span>Figma</span>
+                    </div> -->
+                    <div class="skill-item">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pandas</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Matplotlib</span>
+                    </div>
+                 <!--   <div class="skill-item">
+                        <i class="fab fa-xbox"></i>
+                        <span>XAMPP</span>
+                    </div> -->
+                 
+                  <!--  <div class="skill-item">
+                        <i class="fab fa-google"></i>
+                        <span>Firebase</span>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contact-section section-padding bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title">Contacto</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto">
+                    <form id="contactForm" class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="Nombre" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="Email" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Asunto" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="Mensaje" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg">Enviar Mensaje</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-md-4 text-center">
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <p>uriel.ugarcia11@gmail.com</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <h4>Teléfono</h4>
+                        <p>5576872157</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Ubicación</h4>
+                        <p>México</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2023 Uriel García Cárdenas. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Uriel-Garcia-Cardenas/mineria" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
